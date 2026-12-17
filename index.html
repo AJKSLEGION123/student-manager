@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">Student Manager</div>
+    <nav class="nav">
+      <a href="#">Главная</a>
+      <a href="#">Студенты</a>
+      <a href="#">О нас</a>
+    </nav>
+  </header>
+  <div class="container">
+    <div class="title-block">
+      <h1>Управление студентами</h1>
+      <p>Добавляйте студентов и просматривайте список группы</p>
+    </div>
+    <div class="card">
+      <h2>Добавить студента</h2>
+      <form>
+        <div class="row">
+          <div class="field">
+            <label>Имя</label>
+            <input type="text" placeholder="Введите имя">
+          </div>
+          <div class="field">
+            <label>Фамилия</label>
+            <input type="text" placeholder="Введите фамилию">
+          </div>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label>Email</label>
+            <input type="email" placeholder="Введите email">
+          </div>
+          <div class="field">
+            <label>Группа</label>
+            <input type="text" placeholder="Например: IT-24">
+          </div>
+        </div>
+        <button type="button" class="btn">Добавить студента</button>
+      </form>
+    </div>
+    <div class="card">
+      <h2>Список студентов</h2>
+      <table class="table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Имя</th>
+            <th>Фамилия</th>
+            <th>Email</th>
+            <th>Группа</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Арман</td>
+            <td>Алиев</td>
+            <td>arman@mail.com</td>
+            <td>IT-24</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Данияр</td>
+            <td>Садыков</td>
+            <td>daniyar@mail.com</td>
+            <td>IT-25</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Алина</td>
+            <td>Ким</td>
+            <td>alina@mail.com</td>
+            <td>IT-24</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>Марат</td>
+            <td>Иванов</td>
+            <td>marat@mail.com</td>
+            <td>IT-26</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>
