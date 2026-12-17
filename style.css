@@ -5,6 +5,10 @@
   font-family: Arial, sans-serif;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   background-color: #f2f4f7;
   color: #222;
@@ -24,15 +28,23 @@ body {
   font-size: 18px;
 }
 
+.nav {
+  display: flex;
+  gap: 20px;
+}
+
 .nav a {
   color: #ccc;
   text-decoration: none;
-  margin-left: 20px;
   font-size: 14px;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
 }
 
 .nav a:hover {
   color: #fff;
+  border-bottom-color: #4f7cff;
 }
 
 .container {
@@ -57,6 +69,7 @@ body {
 }
 
 .card {
+  scroll-margin-top: 20px;
   background: #fff;
   border-radius: 8px;
   padding: 25px;
@@ -79,6 +92,10 @@ body {
   flex: 1;
 }
 
+.field-small {
+  flex: 0 0 110px;
+}
+
 .field label {
   display: block;
   font-size: 12px;
@@ -93,6 +110,12 @@ body {
   border-radius: 4px;
   font-size: 14px;
   outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.field input:focus {
+  border-color: #4f7cff;
+  box-shadow: 0 0 0 3px rgba(79, 124, 255, 0.15);
 }
 
 .btn {
@@ -105,6 +128,15 @@ body {
   font-size: 14px;
   cursor: pointer;
   margin-top: 5px;
+  transition: background-color 0.2s;
+}
+
+.btn:hover {
+  background-color: #4f7cff;
+}
+
+.table-wrap {
+  overflow-x: auto;
 }
 
 .table {
@@ -118,13 +150,54 @@ body {
   color: #fff;
   text-align: left;
   padding: 10px;
+  border: 1px solid #222;
 }
 
 .table td {
   padding: 12px 10px;
-  border-bottom: 1px solid #eee;
+  border: 1px solid #e3e6ea;
 }
 
 .table tbody tr:nth-child(even) {
   background-color: #f9f9f9;
+}
+
+.table tbody tr:hover {
+  background-color: #eef2ff;
+}
+
+.about p {
+  color: #555;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.more {
+  display: inline-block;
+  color: #4f7cff;
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.more:hover {
+  color: #222;
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px;
+  }
+
+  .row {
+    flex-direction: column;
+  }
+
+  .field-small {
+    flex-basis: auto;
+  }
 }
